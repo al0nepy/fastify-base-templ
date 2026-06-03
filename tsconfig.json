@@ -3,13 +3,12 @@
     // --- Output & Structure ---
     "outDir": "dist",
     "rootDir": "src",
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["src/*"],
-      "@utils/*": ["utils/*"],
-      "@modules/*": ["modules/*"],
-      "@database/*": ["database/*"],
-      "@constants/*": ["constants/*"]
+      "@/*": ["./src/*"],
+      "@utils/*": ["./utils/*"],
+      "@modules/*": ["./modules/*"],
+      "@database/*": ["./database/*"],
+      "@constants/*": ["./constants/*"]
     },
 
     // --- Module Resolution & Target ---
